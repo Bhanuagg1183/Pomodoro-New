@@ -1,4 +1,4 @@
-# Pomodoro To do - React Productivity Application
+# Pomodoro To Do - React Productivity Application
 
 A beautiful and comprehensive productivity application that seamlessly combines a to-do list with the Pomodoro time-management technique. Built with React, TypeScript, and modern web technologies.
 
@@ -57,17 +57,14 @@ A beautiful and comprehensive productivity application that seamlessly combines 
    git clone [repository-url]
    cd pomodoro-todo
    ```
-
 2. **Install dependencies**
    ```bash
    npm install
    ```
-
 3. **Start development server**
    ```bash
    npm run dev
    ```
-
 4. **Build for production**
    ```bash
    npm run build
