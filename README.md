@@ -2,7 +2,7 @@
 
 A beautiful and comprehensive productivity application that seamlessly combines a to-do list with the Pomodoro time-management technique. Built with React, TypeScript, and modern web technologies.
 
-![PomodoroTodo Preview](https://images.pexels.com/photos/6054359/pexels-photo-6054359.jpeg?auto=compress&cs=tinysrgb&w=1200)
+<!-- ![PomodoroTodo Preview](https://images.pexels.com/photos/6054359/pexels-photo-6054359.jpeg?auto=compress&cs=tinysrgb&w=1200) -->
 
 ## ✨ Features
 
