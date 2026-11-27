@@ -148,7 +148,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Inspiration from modern productivity apps
 
 ## 🔮 Future Enhancements
-
 - [ ] Cloud synchronization
 - [ ] Team collaboration features
 - [ ] Advanced analytics and insights
