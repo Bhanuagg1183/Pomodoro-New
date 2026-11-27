@@ -98,7 +98,6 @@ src/
 - **State Management**: React Context API + useReducer
 
 ## 📱 Responsive Design
-
 The application is fully responsive with breakpoints optimized for:
 - **Mobile**: < 768px (Touch-friendly interface)
 - **Tablet**: 768px - 1024px (Adapted layouts)
