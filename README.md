@@ -85,7 +85,6 @@ src/
 ```
 
 ## 🔧 Technologies Used
-
 - **Frontend**: React 18, TypeScript
 - **Styling**: CSS3, Flexbox, Grid
 - **Animations**: Framer Motion
