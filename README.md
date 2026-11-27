@@ -127,7 +127,6 @@ The application is fully responsive with breakpoints optimized for:
 - **No Account Required**: Immediate use without registration
 
 ## 🤝 Contributing
-
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit changes (`git commit -m 'Add amazing feature'`)
