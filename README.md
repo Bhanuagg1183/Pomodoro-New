@@ -121,7 +121,6 @@ The application is fully responsive with breakpoints optimized for:
 - **Data Recovery**: Graceful handling of corrupted data
 
 ## 🔒 Privacy & Security
-
 - **Local Storage Only**: No data sent to external servers
 - **No Tracking**: No analytics or user tracking
 - **Offline Capable**: Works completely offline
